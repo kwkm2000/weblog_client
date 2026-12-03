@@ -24,7 +24,7 @@
     "typescript": "5.2.2"
   },
   "devDependencies": {
-    "@next/font": "13.4.19",
+    "@next/font": "13.5.11",
     "@playwright/test": "^1.37.1",
     "@types/draft-js": "^0.11.10",
     "@types/draftjs-to-html": "^0.8.1",
